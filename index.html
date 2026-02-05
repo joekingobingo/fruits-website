@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Froots Menu</title>
+
+  <link rel="icon" type="image/png" sizes="64x64" href="fruits.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Froots</h1>
+    <p id="text"></p>
+  </header>
+
+  <!-- CATEGORIES -->
+  <div class="categories-wrapper">
+    <button class="arrow" onclick="scrollCategories(-1)">&#10094;</button>
+
+    <div class="categories" id="categories">
+      <button onclick="filterMenu('cocktail')">Cocktail</button>
+<button onclick="filterMenu('plate')">Plate</button>
+<button onclick="filterMenu('strawberry')">Strawberry</button>
+<button onclick="filterMenu('milkshake')">Milkshake</button>
+<button onclick="filterMenu('smoothie')">Smoothie</button>
+<button onclick="filterMenu('juice')">Juice</button>
+<button onclick="filterMenu('beverage')">Beverage</button>
+<button onclick="filterMenu('crepe')">Crepe Sweet</button>
+<button onclick="filterMenu('pancakes')">Pancakes</button>
+<button onclick="filterMenu('mojito')">Mojito</button>
+<button onclick="filterMenu('cake')">Cake</button>
+
+
+
+    </div>
+
+
+    <button class="arrow" onclick="scrollCategories(1)">&#10095;</button>
+  </div>
+
+
+
+  <!-- MENU -->
+  <section class="menu">
+    <!--Item 1-->
+    <div class="item cocktail">
+      <img src="avocado first item.png" alt="Avocado">
+      <h3 class="title">Avocado</h3>
+      <p>Avocado, Achta, Nuts, Honey &
+        Fresh Fruits <br> _Add any flavor for an
+        extra 50,000L.L</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$5</span></div>
+        <div><span>M:350ml</span><span class="price">$7</span></div>
+        <div><span>L:500ml</span><span class="price">$9</span></div>
+      </div>
+    </div>
+    <!--Item 2 -->
+    <div class="item cocktail">
+      <img src="Screenshot 2026-01-29 183751.png" alt="Avocado">
+      <h3 class="title">Avoccino Cup</h3>
+      <p>Avocado , Achta , halewet l jeben , pistachio &
+        honey. <br>_For an extra 50,000L.L </p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$6</span></div>
+        <div><span>M:350ml</span><span class="price">$8</span></div>
+        <div><span>L:500ml</span><span class="price">$9</span></div>
+      </div>
+    </div>
+
+
+    <!--Item 3 -->
+    <div class="item cocktail">
+      <img src="Screenshot 2026-02-02 230952.png" alt="Avocado">
+      <h3 class="title">V.I.P &#11088;&#11088;&#11088;</h3>
+      <p> Avocado, extra layers Achta,nuts,fruits
+        & honey. <br> _For an extra 50,000 </p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$6</span></div>
+        <div><span>M:350ml</span><span class="price">$8</span></div>
+        <div><span>L:500ml</span><span class="price">$9</span></div>
+      </div>
+    </div>
+
+    <!--Item 4 -->
+    <div class="item cocktail">
+      <img src="frootzio.png" alt="Avocado">
+      <h3 class="title">Frootzeo</h3>
+      <p>Avocado , Extra oreo & Nutella <br> _for an
+        extra 50,000L.L</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$6</span></div>
+        <div><span>M:350ml</span><span class="price">$8</span></div>
+        <div><span>L:500ml</span><span class="price">$9</span></div>
+      </div>
+    </div>
+
+    <!--Item 5 -->
+    <div class="item cocktail">
+      <img src="avocadoo.webp" alt="Avocado">
+      <h3 class="title">Froots-cup</h3>
+      <p>,Achta,Nutella,fresh fruits &
+        Honey <br>_For an extra 50,000L.L</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$6</span></div>
+        <div><span>M:350ml</span><span class="price">$8</span></div>
+        <div><span>L:500ml</span><span class="price">$9</span></div>
+      </div>
+    </div>
+
+    <!--Item 6 -->
+
+    <div class="item cocktail new">
+      <span class="new-badge">✨ New</span>
+
+      <img src="Screenshot 2026-01-29 185252.png"Avocado">
+      <h3 class="title">Imperial Cup &#128081;</h3>
+      <p>
+        Da3oukiyi , Avocado ,Achta, honey ,
+        pistachio crunchy & cashew. <br>_For an
+        extra 50,000L.L
+      </p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$6</span></div>
+        <div><span>M:350ml</span><span class="price">$8.5</span></div>
+        <div><span>L:500ml</span><span class="price">$9.5</span></div>
+      </div>
+    </div>
+
+    <!--Item 7 -->
+    <div class="item cocktail">
+      <img src="Screenshot 2026-01-29 192213.png" alt="Avocado">
+      <h3 class="title">Trio Cocktail</h3>
+      <p> Half Avocado , Half strawberry , Half Mango , Achta , Fresh fruits sliced ,Honey & Nuts. </p> <br> _Add any flavor for an extra
+        50,000L.L</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$5</span></div>
+        <div><span>M:350ml</span><span class="price">$7</span></div>
+        <div><span>L:500ml</span><span class="price">$9</span></div>
+      </div>
+    </div>
+
+
+    <!--Item 8-->
+    <div class="item cocktail">
+      <img src="coco che2af.png" alt="Avocado">
+      <h3 class="title">Cocktail Che2af</h3>
+      <p>Fruits che2af, strawberry juice, Avocado,
+        Achta,Honey
+        nuts <br>_for an extra 50,000L.L</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$5</span></div>
+        <div><span>M:350ml</span><span class="price">$7</span></div>
+        <div><span>L:500ml</span><span class="price">$9</span></div>
+      </div>
+    </div>
+
+    <!--Item 9-->
+    <div class="item cocktail">
+      <img src="banocado.png" alt="Avocado">
+      <h3 class="title">Banocado</h3>
+      <p>Avocado, ghazel l banet , honey ,
+        pistachio nuts <br>_Chocolate syrup add
+        50.000L.L </p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$6</span></div>
+        <div><span>M:350ml</span><span class="price">$8</span></div>
+        <div><span>L:500ml</span><span class="price">$9</span></div>
+      </div>
+    </div>
+
+    <!--item 10-->
+    <div class="item cocktail">
+      <img src="Screenshot 2026-01-29 195027.png" alt="Avocado">
+      <h3 class="title">3esmaliyi Avocado</h3>
+      <p>Avocado , 3esmaliyi,pistachio & nutella <br>_For an extra 50,000L.L </p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$6</span></div>
+        <div><span>M:350ml</span><span class="price">$8</span></div>
+        <div><span>L:500ml</span><span class="price">$9</span></div>
+      </div>
+    </div>
+
+    <!--The plate section-->
+
+    <!--Item 1-->
+    <div class="item plate">
+      <img src="achta fruit plate.png" alt="Avocado">
+      <h3 class="title">Avocado-Achta Plate</h3>
+      <p>Avocado , Achta , nuts , honey &
+        fresh fruits. <br>_For an extra 50,000</p>
+
+      <div class="sizes">
+        <div></div>
+        <div><span>5/Pax</span><span class="price">$20</span></div>
+        <div></div>
+        <div><span>10/Pax</span><span class="price">$30</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--Item 2 -->
+    <div class="item plate">
+      <img src="avocado plate.png" alt="Avocado">
+      <h3 class="title">Avoccino-plate</h3>
+      <p>Avocado , Achta , halewet l jeben , pistachio &
+        honey. <br>_For an extra 50,000L.L</p>
+
+      <div class="sizes">
+        <div></div>
+        <div><span>5/Pax</span><span class="price">$20</span></div>
+        <div></div>
+        <div><span>10/Pax</span><span class="price">$30</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--Item 3-->
+    <div class="item plate">
+      <img src="fruite salad plate.png" alt="Avocado">
+      <h3 class="title">Fruits-plate</h3>
+      <p>Customize your favorite fruits in a plate. <br>_For an extra 50,000</p>
+
+      <div class="sizes">
+        <div></div>
+        <div><span>5/Pax</span><span class="price">$20</span></div>
+        <div></div>
+        <div><span>10/Pax</span><span class="price">$30</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--item 4-->
+    <div class="item plate">
+      <img src="salad de fruit.webp" alt="Avocado">
+      <h3 class="title">Fruits-Salad</h3>
+      <p>Banana,Pineapple,
+        pomegranete,kiwi,strawberry,orange,
+        honey& nuts. <br>_For an extra 50,000</p>
+
+      <div class="sizes">
+        <div></div>
+        <div><span>5/Pax</span><span class="price">$20</span></div>
+        <div></div>
+        <div><span>10/Pax</span><span class="price">$30</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--Item 5-->
+    <div class="item plate new">
+      <span class="new-badge">✨ New</span>
+
+      <img src="3esmaliye avocado plate.png" alt="Avocado">
+      <h3 class="title">3esmaliyi-Avocado plate</h3>
+      <p>Avocado , 3esmaliyi, pistachio & Nutella.
+        <br>_For an
+        extra 50,000L.L
+      </p>
+      <div class="sizes">
+        <div></div>
+        <div><span>5/Pax</span><span class="price">$25</span></div>
+        <div></div>
+        <div><span>10/Pax</span><span class="price">$35</span></div>
+        <div></div>
+      </div>
+
+
+    </div>
+
+    <!--item 6-->
+    <div class="item plate">
+      <img src="avocado achta plate.png" alt="Avocado">
+      <h3 class="title">Achta-Plate</h3>
+      <p>Fresh Fruits ,Achta Baladiyi ,nuts , pistachio
+        crunchy & Honey. <br>_For an extra 50,000</p>
+
+      <div class="sizes">
+        <div></div>
+        <div><span>5/Pax</span><span class="price">$20</span></div>
+        <div></div>
+        <div><span>10/Pax</span><span class="price">$30</span></div>
+        <div></div>
+      </div>
+    </div>
+    <!--Item 7-->
+
+    <div class="item plate new">
+      <span class="new-badge">✨ New</span>
+
+      <img src="Screenshot 2026-01-22 092352.png" alt="Avocado">
+      <h3 class="title">Imperial Avocado Plate &#128081;</h3>
+      <p>Da3oukiyi , Avocado , Achta , pistachio crunchy
+        cashew & Honey.
+        <br>_For an
+        extra 50,000L.L
+      </p>
+      <div class="sizes">
+        <div></div>
+        <div><span>5/Pax</span><span class="price">$20</span></div>
+        <div></div>
+        <div><span>10/Pax</span><span class="price">$30</span></div>
+        <div></div>
+      </div>
+
+
+    </div>
+
+    <!--Strawberry section -->
+    <!--Item 1-->
+
+    <div class="item strawberry">
+      <img src="Screenshot 2026-01-28 143615.png" alt="Avocado">
+      <h3 class="title">Huge Dubai chocolate brownies plate(2prs)</h3>
+      <p>Brownies , strawberry, chocolate ,
+        pistachio , 3esmaliyi. <br>_For an extra
+        50,000L.L</p>
+
+      <div class="sizes">
+        <div></div>
+        <div><span>L:500ml</span><span class="price">$9</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--Item 2-->
+    <div class="item strawberry">
+      <img src="avocadoo.webp" alt="Avocado">
+      <h3 class="title">Chocolate Dubai Strawberry Cup</h3>
+      <p>Strawberry,chocolate/ extra pistachio
+        3esmaliyi . <br>_For an extra
+        50,000L.L</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$6</span></div>
+        <div><span>M:350ml</span><span class="price">$8</span></div>
+        <div><span>L:500ml</span><span class="price">$9</span></div>
+      </div>
+    </div>
+
+    <!--Item 3-->
+    <div class="item strawberry">
+      <img src="Screenshot 2026-01-28 144145.png" alt="Avocado">
+      <h3 class="title">Brownies Dubai Chocolate Cup</h3>
+      <p>Brownies , pistachio, 3esmaliyi ,
+        strawberry, chocolate syrup. <br>_For an extra
+        50,000L.L</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$6</span></div>
+        <div><span>M:350ml</span><span class="price">$8</span></div>
+        <div><span>L:500ml</span><span class="price">$9</span></div>
+      </div>
+    </div>
+
+    <!--Milkshake Section-->
+    <!--Item 1-->
+    <div class="item milkshake">
+      <img src="milkshake.jpg" alt="Avocado">
+      <h3 class="title">Milkshake-Nutella</h3>
+      <p>Nutella, Milk ,cream, Nutella syrup </p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$5</span></div>
+        <div><span>M:350ml</span><span class="price">$6</span></div>
+        <div><span>L:500ml</span><span class="price">$8</span></div>
+      </div>
+    </div>
+
+    <!--Item 2-->
+    <div class="item milkshake">
+      <img src="oreo shake.avif" alt="Avocado">
+      <h3 class="title">Milkshake-Oreo</h3>
+      <p>Oreo, Milk, syrup chocolate ,oreo flakes,
+        cream . </p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$5</span></div>
+        <div><span>M:350ml</span><span class="price">$6</span></div>
+        <div><span>L:500ml</span><span class="price">$8</span></div>
+      </div>
+    </div>
+    <!--Item 3-->
+    <div class="item milkshake">
+      <img src="strawbarry shak.avif" alt="Avocado">
+      <h3 class="title">Milkshake-Strawberry</h3>
+      <p>Strawberry fresh, Milk, syrup
+        strawberry& cream.</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$4</span></div>
+        <div><span>M:350ml</span><span class="price">$5</span></div>
+        <div><span>L:500ml</span><span class="price">$6</span></div>
+      </div>
+    </div>
+
+    <!--Item 4-->
+    <div class="item milkshake">
+      <img src="banana and strawberry.webp" alt="Avocado">
+      <h3 class="title">Milkshake-Banana & Strawberry</h3>
+      <p>Banana fresh , Milk , strawberry &
+        cream.</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$4</span></div>
+        <div><span>M:350ml</span><span class="price">$5</span></div>
+        <div><span>L:500ml</span><span class="price">$6</span></div>
+      </div>
+    </div>
+    <!--item new--> 
+        <div class="item milkshake">
+      <img src="banana shake.png" alt="Avocado">
+      <h3 class="title">Milkshake-Banana</h3>
+      <p>Banana fresh , Milk &
+        cream.</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$4</span></div>
+        <div><span>M:350ml</span><span class="price">$5</span></div>
+        <div><span>L:500ml</span><span class="price">$6</span></div>
+      </div>
+    </div>
+
+    <!--Item 5-->
+    <div class="item milkshake new">
+      <span class="new-badge">✨ New</span>
+
+      <img src="Screenshot 2026-01-29 195734.png" alt="Avocado">
+      <h3 class="title">Milkshake-Lotus</h3>
+      <p>Lotus spread , crunchy lotus , Milk &
+        cream. </p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$5</span></div>
+        <div><span>M:350ml</span><span class="price">$6</span></div>
+        <div><span>L:500ml</span><span class="price">$8</span></div>
+      </div>
+    </div>
+
+    <!--Item 6-->
+    <div class="item milkshake new">
+      <span class="new-badge">✨ New</span>
+
+      <img src="shake caramell.webp" alt="Avocado">
+      <h3 class="title">Milkshake-Caramel</h3>
+      <p>Caramel , Milk , Vanille.</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$5</span></div>
+        <div><span>M:350ml</span><span class="price">$6</span></div>
+        <div><span>L:500ml</span><span class="price">$8</span></div>
+      </div>
+    </div>
+
+    <!--Smoothie Section-->
+    <!--Item 1 -->
+    <div class="item smoothie">
+      <img src="al faraz al smoothie.png" alt="Avocado">
+      <h3 class="title">Strawberry - Smoothie</h3>
+
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$3</span></div>
+        <div><span>M:350ml</span><span class="price">$3.5</span></div>
+        <div><span>L:500ml</span><span class="price">$4.5</span></div>
+      </div>
+    </div>
+
+    <!--Item 2-->
+    <div class="item smoothie">
+      <img src="smoothie manga.webp" alt="Avocado">
+      <h3 class="title">Mango - Smoothie </h3>
+
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$4</span></div>
+        <div><span>M:350ml</span><span class="price">$4.5</span></div>
+        <div><span>L:500ml</span><span class="price">$6</span></div>
+      </div>
+    </div>
+
+    <!--Item 3-->
+    <div class="item smoothie">
+      <img src="avocadoo.webp" alt="Avocado">
+      <h3 class="title">Trio - Smoothie </h3>
+
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$4.5</span></div>
+        <div><span>M:350ml</span><span class="price">$6</span></div>
+        <div><span>L:500ml</span><span class="price">$7</span></div>
+      </div>
+    </div>
+
+    <!--Item 4-->
+    <div class="item smoothie">
+      <img src="Screenshot 2026-02-02 230837.png" alt="Avocado">
+      <h3 class="title">Double - Smoothie </h3>
+
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$4</span></div>
+        <div><span>M:350ml</span><span class="price">$4.5</span></div>
+        <div><span>L:500ml</span><span class="price">$6</span></div>
+      </div>
+    </div>  
+
+    <!--Item 5 new--> 
+        <div class="item smoothie new">
+      <span class="new-badge">✨ New</span>
+
+      <img src="1d26e47c-3f31-4b71-88dd-e4181c41e4a6.png" alt="Avocado">
+      <h3 class="title">Coffee Smoothie</h3>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$4</span></div>
+        <div><span>M:350ml</span><span class="price">$5</span></div>
+        <div><span>L:500ml</span><span class="price">$6</span></div>
+      </div>
+    </div> 
+
+    <!--Item 6 new --> 
+         <div class="item smoothie new">
+      <span class="new-badge">✨ New</span>
+
+      <img src="avocadoo.webp" alt="Avocado">
+      <h3 class="title">Peanut Pouttee Smoothie </h3>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$4.5</span></div>
+        <div><span>M:350ml</span><span class="price">$5.5</span></div>
+        <div><span>L:500ml</span><span class="price">$6.5</span></div>
+      </div>
+    </div>
+
+
+
+
+
+    <!--Juice section --> 
+
+    <!--Item new cocktail --> 
+      <div class="item juice">
+      <img src="cocktail juice juice.png" alt="Avocado">
+      <h3 class="title">Cocktail</h3>
+      <p>Fresh Cocktail juice.</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$2.5</span></div>
+        <div><span>M:350ml</span><span class="price">$3.5</span></div>
+        <div><span>L:550ml</span><span class="price">$4.5</span></div>
+      </div>
+    </div>
+    <!--item 1 -->
+    <div class="item juice">
+      <img src="orange.webp" alt="Avocado">
+      <h3 class="title">Orange Juice </h3>
+      <p>Fresh Orange</p>
+
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$2</span></div>
+        <div><span>M:350ml</span><span class="price">$2.5</span></div>
+        <div><span>L:550ml</span><span class="price">$3.5</span></div>
+      </div>
+    </div>
+
+    <!--item 2 -->
+    <div class="item juice">
+      <img src="lemonadee.jpg" alt="Avocado">
+      <h3 class="title">Lemonade </h3>
+      <p>Homemade juice</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$3</span></div>
+        <div><span>M:350ml</span><span class="price">$3.5</span></div>
+        <div><span>L:550ml</span><span class="price">$4.5</span></div>
+      </div>
+    </div>
+    <!--Item 3-->
+    <div class="item juice">
+      <img src="carrots.avif" alt="Avocado">
+      <h3 class="title">Carrots </h3>
+      <p>Fresh juice</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$2</span></div>
+        <div><span>M:350ml</span><span class="price">$2.5</span></div>
+        <div><span>L:550ml</span><span class="price">$3.5</span></div>
+      </div>
+    </div>
+    <!--Item 4-->
+    <div class="item juice">
+      <img src="romennn.avif" alt="Avocado">
+      <h3 class="title">Pomegranate</h3>
+      <p>Fresh juice</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$3.5</span></div>
+        <div><span>M:350ml</span><span class="price">$4.5</span></div>
+        <div><span>L:550ml</span><span class="price">$6</span></div>
+      </div>
+    </div> 
+    <!--Item 5--> 
+      <div class="item juice">
+      <img src="gripfr.webp" alt="Avocado">
+      <h3 class="title">Griffeon</h3>
+      <p>Fresh juice</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$1.5</span></div>
+        <div><span>M:350ml</span><span class="price">$2</span></div>
+        <div><span>L:550ml</span><span class="price">$3.5</span></div>
+      </div>
+    </div> 
+    <!--item 6--> 
+      <div class="item juice">
+      <img src="annanana.webp" alt="Avocado">
+      <h3 class="title">Ananas</h3>
+      <p>Fresh juice</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$3.5</span></div>
+        <div><span>M:350ml</span><span class="price">$4.5</span></div>
+        <div><span>L:550ml</span><span class="price">$6</span></div>
+      </div>
+    </div> 
+    <!--item 7--> 
+      <div class="item juice">
+      <img src="mango.jpg" alt="Avocado">
+      <h3 class="title">Mango</h3>
+      <p>Fresh juice</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$3</span></div>
+        <div><span>M:350ml</span><span class="price">$4</span></div>
+        <div><span>L:550ml</span><span class="price">$5</span></div>
+      </div>
+    </div> 
+
+    <!--item 8--> 
+      <div class="item juice">
+      <img src="straw.webp" alt="Avocado">
+      <h3 class="title">Strawberry</h3>
+      <p>Fresh juice</p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$3</span></div>
+        <div><span>M:350ml</span><span class="price">$4</span></div>
+        <div><span>L:550ml</span><span class="price">$5</span></div>
+      </div>
+    </div>
+    <!--Item 9 new--> 
+    
+    <div class="item juice new">
+      <span class="new-badge">✨ New</span>
+
+      <img src="glow.png" alt="Avocado">
+      <h3 class="title">Swise Glow</h3>
+      <p>
+        Orange , Mango , Carrot.
+      </p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$2.5</span></div>
+        <div><span>M:350ml</span><span class="price">$3.5</span></div>
+        <div><span>L:500ml</span><span class="price">$4.5</span></div>
+      </div>
+    </div> 
+
+    <!--Item 10 new--> 
+    
+    <div class="item juice new">
+      <span class="new-badge">✨ New</span>
+
+      <img src="pink drink pararara.jpg" alt="Avocado">
+      <h3 class="title">Pink Paradise &#128081;</h3>
+      <p>
+        Pomegranete , Strawberry , Carrot.
+      </p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$2.5</span></div>
+        <div><span>M:350ml</span><span class="price">$3.5</span></div>
+        <div><span>L:500ml</span><span class="price">$4.5</span></div>
+      </div>
+    </div> 
+
+    <!--Item 11 new--> 
+    
+    <div class="item juice new">
+      <span class="new-badge">✨ New</span>
+
+      <img src="mint lemonade.jpeg" alt="Avocado">
+      <h3 class="title">Mint Lemonade</h3>
+      <p> Mint , Lemonade.
+      </p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$2.5</span></div>
+        <div><span>M:350ml</span><span class="price">$3.5</span></div>
+        <div><span>L:500ml</span><span class="price">$4.5</span></div>
+      </div>
+    </div> 
+
+
+    <!--item 12 new --> 
+        <div class="item juice new">
+      <span class="new-badge">✨ New</span>
+
+      <img src="7 juices.jpg" alt="Avocado">
+      <h3 class="title">Detox drinks bundle</h3>
+      <p> 6 bootle 100 ml
+      </p>
+
+      <div class="sizes">
+        <div></div>
+        <div><span>M:350ml</span><span class="price">$7</span></div>
+        <div></div>
+      </div>
+    </div> 
+
+
+
+
+
+    <!--Beverage-->
+    <!--Item 1-->
+    <div class="item beverage">
+      <img src="rim water 0.5.jpg" alt="Avocado">
+      <h3 class="title">Mineral Water</h3>
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span>Small</span><span class="price">$0.4</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--Item 2-->
+    <div class="item beverage">
+      <img src="spark.webp" alt="Avocado">
+      <h3 class="title">Sparkling water </h3>
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span class="price">$1</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--Item 3-->
+    <div class="item beverage">
+      <img src="coffefefe cup.avif" alt="Avocado">
+      <h3 class="title">Turkish Coffee for 2 cups </h3>
+
+
+      <div class="sizes">
+        <div></div>
+        <div>><span class="price">$2</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--item 4-->
+    <div class="item beverage">
+      <img src="coffefefe cup.avif" alt="Avocado">
+      <h3 class="title">Turkish Coffee for 4 cups </h3>
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span class="price">$3</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--Item 5-->
+    <div class="item beverage">
+      <img src="ahwe.webp" alt="Avocado">
+      <h3 class="title">Turkish Coffee for 4P </h3>
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span class="price">$3.5</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--Item 6-->
+    <div class="item beverage">
+      <img src="ammer.avif" alt="Avocado">
+      <h3 class="title">American -coffee </h3>
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span class="price">$3.5</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--Item 7-->
+
+    <div class="item beverage">
+      <img src="nescafee.webp" alt="Avocado">
+      <h3 class="title">Nescaffee </h3>
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span class="price">$0.6</span></div>
+        <div></div>
+      </div>
+    </div>
+
+
+    <!--Crepe sweets -->
+    <!--item 1-->
+
+    <div class="item crepe">
+      <img src="mama crepe.png" alt="Avocado">
+      <h3 class="title">Mama-crepe </h3>
+      <p>Homemade, butter , sugar </p>
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span>Regular</span><span class="price">$3.5</span></div>
+        <div></div>
+      </div>
+    </div> 
+
+
+    <!--Item 2-->
+    <div class="item crepe">
+      <img src="a06ccbfe-9bdc-46db-bb90-8b344246cad3.jpg" alt="Avocado">
+      <h3 class="title">Nutella -Nestle-crepe</h3>
+
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span>Regular</span><span class="price">$5</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--Item 3-->
+    <div class="item crepe">
+      <img src="Screenshot 2026-01-28 150545.png" alt="Avocado">
+      <h3 class="title">Nutella -brownies crepe</h3>
+
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span>Regular</span><span class="price">$6</span></div>
+        <div></div>
+      </div>
+    </div>
+    <!--Item 4-->
+    <div class="item crepe">
+      <img src="c904a557-55df-4c2e-a39c-146b13383dc2.jpg" alt="Avocado">
+      <h3 class="title">Nutella- lotus crepe </h3>
+
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span>Regular</span><span class="price">$6</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--Item 5-->
+    <div class="item crepe">
+      <img src="oreo crepe.png" alt="Avocado">
+      <h3 class="title">Nutella -oreo crepe </h3>
+
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span>Regular</span><span class="price">$6</span></div>
+        <div></div>
+      </div>
+    </div>
+    <!--Item 6-->
+    <div class="item crepe">
+      <img src="nunuanunimis.jpg" alt="Avocado">
+      <h3 class="title">Pistachio-brownies crepe</h3>
+
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span>Regular</span><span class="price">$7</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--Item 7-->
+    <div class="item crepe new">
+      <span class="new-badge">✨ New</span>
+
+      <img src="sinamon crepe.png" alt="Avocado">
+      <h3 class="title">Cinamon sugar crepe </h3>
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span>Regular</span><span class="price">$4</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--Item 8-->
+    <div class="item crepe new">
+      <span class="new-badge">✨ New</span>
+
+      <img src="2ouzi crepe.png" alt="Avocado">
+      <h3 class="title">2ouze crepe </h3>
+      <p>Homemade crepe, fresh fruits , Achta
+        pistachio chocolate & cream </p>
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span>Regular</span><span class="price">$10</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--item 9-->
+
+    <div class="item crepe">
+      <img src="sushi crepe.png" alt="Avocado">
+      <h3 class="title">Suchi -crepe</h3>
+      <p>Fruits, oreo , lotus , brownies & Marshmallows</p>
+
+
+
+      <div class="sizes">
+        <div><span>10 pcs</span><span class="price">$9</span></div>
+        <div><span>15 pcs</span><span class="price">$17</span></div>
+        <div><span>25 pcs</span><span class="price">$20</span></div>
+        <div><span>30 pcs</span><span class="price">$25</span></div>
+      </div>
+    </div>
+
+    <!--pancakes-->
+    <!--item 1-->
+    <div class="item pancakes">
+      <img src="honey bliss.png" alt="Avocado">
+      <h3 class="title">Honey Bliss </h3>
+      <p>3pcs pancakes, honey,strawberry </p>
+
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span>Regular</span><span class="price">$4</span></div>
+        <div></div>
+      </div>
+    </div>
+    <!--item 2-->
+    <div class="item pancakes">
+      <img src="serooopp  wala bel khayaal.png" alt="Avocado">
+      <h3 class="title">Strawberry touch </h3>
+      <p>3pcs pancakes,strawberry syrup,strawberry
+        fruits. </p>
+
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span>Regular</span><span class="price">$4.5</span></div>
+        <div></div>
+      </div>
+    </div>
+    <!--item 3-->
+    <div class="item pancakes">
+      <img src="pan fruitsss and pinut.png" alt="Avocado">
+      <h3 class="title">PB-Drizzle</h3>
+      <p>3pcs pacakes, peanut butter & fruits </p>
+
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span>Regular</span><span class="price">$4.5</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--item 4-->
+    <div class="item pancakes">
+      <img src="pina chocolate and fruits.png" alt="Avocado">
+      <h3 class="title">Froots-special mix </h3>
+      <p>3pcs pancakes ,chocolate,bananas &
+        strawberry </p>
+
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span>Regular</span><span class="price">$5</span></div>
+        <div></div>
+      </div>
+    </div>
+
+    <!--plate crepe --> 
+        <div class="item pancakes">
+      <img src="crepe plate.png" alt="Avocado">
+      <h3 class="title">Mini-Pancakes </h3>
+      <p>Chocolat,Fruits,Honey </p>
+
+
+      <div class="sizes">
+        <div></div>
+        <div><span>15pcs</span><span class="price">$15</span></div>
+        <div></div>
+        <div><span>20pcs</span><span class="price">$17</span></div>
+      </div>
+    </div> 
+
+    <!--mojito-->
+
+        <!--Item 1-->
+    <div class="item mojito">
+      <img src="mojito strawberry.png" alt="Avocado">
+      <h3 class="title">Mojito strawberry</h3>
+      <p></p>
+
+      <div class="sizes">
+        <div><span>S:250ml</span><span class="price">$4.5</span></div>
+        <div><span>M:350ml</span><span class="price">$5.5</span></div>
+        <div><span>L:500ml</span><span class="price">$6.5</span></div>
+      </div>
+    </div> 
+
+    <!--Item 2--> 
+       <div class="item mojito">
+      <img src="lemonade mojito.png" alt="Avocado">
+      <h3 class="title">Mojito Lemonade </h3>
+      <p></p>
+
+      <div class="sizes">
+                <div><span>S:250ml</span><span class="price">$4.5</span></div>
+        <div><span>M:350ml</span><span class="price">$5.5</span></div>
+        <div><span>L:500ml</span><span class="price">$6.5</span></div>
+
+      </div>
+    </div> 
+
+    <!--cakes--> 
+    <!-- item 1--> 
+
+            <div class="item cake new">
+      <span class="new-badge">✨ New</span>
+
+      <img src="unnamed.png" alt="Avocado">
+      <h3 class="title">Fruit cake</h3>
+
+      <div class="sizes">
+        <div></div>
+        <div><span></span><span class="price">$40</span></div>
+        <div></div>
+      </div>
+    </div>  
+
+    <!--ITEM 2 -->
+
+                <div class="item cake new">
+      <span class="new-badge">✨ New</span>
+
+      <img src="strawberry cake.jpg" alt="Avocado">
+      <h3 class="title">strawberry Cake </h3>
+
+      <div class="sizes">
+        <div></div>
+        <div><span></span><span class="price">$40</span></div>
+        <div></div>
+      </div>
+    </div>  
+   <div></div>
+
+
+
+
+  </section>
+
+<section>
+  <footer>Thank you for choosing Froots,<br>All Love from Froots Team ❤️
+</footer>
+</section>
+
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
